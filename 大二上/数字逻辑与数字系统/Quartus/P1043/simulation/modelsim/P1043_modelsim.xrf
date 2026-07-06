@@ -1,0 +1,10 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1043.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/db/P1043.cbx.xml
+design_name = P1043
+instance = comp, \Q~output , Q~output, P1043, 1
+instance = comp, \CLK~input , CLK~input, P1043, 1
+instance = comp, \K~input , K~input, P1043, 1
+instance = comp, \J~input , J~input, P1043, 1
+instance = comp, \inst~0 , inst~0, P1043, 1

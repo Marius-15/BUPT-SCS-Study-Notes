@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\personal\Desktop\BUPT\Digital_logic\Quartus\P156T13\simulation\qsim
+vP156T13
+Z1 IjFPgmaU>ccJ5^Z]jN4V_H1
+Z2 VdC>e7hi`;dzLK[Z[fBKR73
+Z3 dD:\personal\Desktop\BUPT\Digital_logic\Quartus\P156T13\simulation\qsim
+Z4 w1766314816
+Z5 8P156T13.vo
+Z6 FP156T13.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@p156@t13
+!i10b 1
+Z10 !s100 Ude6]<RJa<_4KPbOm5IMX2
+!s85 0
+Z11 !s108 1766314817.031000
+Z12 !s107 P156T13.vo|
+Z13 !s90 -work|work|P156T13.vo|
+!s101 -O0
+vP156T13_vlg_check_tst
+!i10b 1
+!s100 9I5f^l?z0405N7F[LPljd3
+I<f92d[hYD@ZjiN:=^CJZZ0
+V^[MDk1Gh3AKajHoP>V=d72
+R3
+R4
+Z14 8P156T13.vt
+Z15 FP156T13.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z16 !s108 1766314817.104000
+Z17 !s107 P156T13.vt|
+Z18 !s90 -work|work|P156T13.vt|
+!s101 -O0
+R8
+n@p156@t13_vlg_check_tst
+vP156T13_vlg_sample_tst
+!i10b 1
+!s100 [^h06Ck:EmYSczfSBoUeX1
+ICUm@a@05KN5>0zFN9X4gW0
+V2CHg0U:Sg0=cdOhjggh7z1
+R3
+R4
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+n@p156@t13_vlg_sample_tst
+vP156T13_vlg_vec_tst
+!i10b 1
+!s100 eW1ZfC=F@gJd<Fb50`3a03
+InIWM0b2ZLM=WR>TPoB8_@2
+VG9JGc^XHZzO4j:om7`FOo2
+R3
+R4
+R14
+R15
+L0 279
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+n@p156@t13_vlg_vec_tst

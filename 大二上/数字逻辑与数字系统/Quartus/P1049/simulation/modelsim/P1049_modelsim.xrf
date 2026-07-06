@@ -1,0 +1,13 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1049.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/db/P1049.cbx.xml
+design_name = P1049
+instance = comp, \CLK~input , CLK~input, P1049, 1
+instance = comp, \CLK~inputclkctrl , CLK~inputclkctrl, P1049, 1
+instance = comp, \Z~output , Z~output, P1049, 1
+instance = comp, \Q0~output , Q0~output, P1049, 1
+instance = comp, \Q1~output , Q1~output, P1049, 1
+instance = comp, \Q2~output , Q2~output, P1049, 1
+instance = comp, \AND1~1 , AND1~1, P1049, 1
+instance = comp, \AND1~0 , AND1~0, P1049, 1

@@ -1,0 +1,10 @@
+|P156T11
+X <= or1.DB_MAX_OUTPUT_PORT_TYPE
+C => and2.IN0
+D => and2.IN1
+E => and3.IN0
+F => and3.IN1
+A => and1.IN0
+B => and1.IN1
+
+

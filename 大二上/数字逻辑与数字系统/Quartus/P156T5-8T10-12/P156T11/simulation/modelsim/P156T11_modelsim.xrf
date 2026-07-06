@@ -1,0 +1,13 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P156T11/P156T11.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P156T11/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P156T11/db/P156T11.cbx.xml
+design_name = P156T11
+instance = comp, \C~input , C~input, P156T11, 1
+instance = comp, \X~output , X~output, P156T11, 1
+instance = comp, \A~input , A~input, P156T11, 1
+instance = comp, \B~input , B~input, P156T11, 1
+instance = comp, \D~input , D~input, P156T11, 1
+instance = comp, \F~input , F~input, P156T11, 1
+instance = comp, \E~input , E~input, P156T11, 1
+instance = comp, \or1~0 , or1~0, P156T11, 1

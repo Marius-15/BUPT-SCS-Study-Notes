@@ -1,0 +1,14 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10410/P10410.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10410/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10410/db/P10410.cbx.xml
+design_name = P10410
+instance = comp, \CLK~input , CLK~input, P10410, 1
+instance = comp, \CLK~inputclkctrl , CLK~inputclkctrl, P10410, 1
+instance = comp, \Z~output , Z~output, P10410, 1
+instance = comp, \Q0~output , Q0~output, P10410, 1
+instance = comp, \Q1~output , Q1~output, P10410, 1
+instance = comp, \Q2~output , Q2~output, P10410, 1
+instance = comp, \D0~0 , D0~0, P10410, 1
+instance = comp, \D1~0 , D1~0, P10410, 1
+instance = comp, \D2~0 , D2~0, P10410, 1

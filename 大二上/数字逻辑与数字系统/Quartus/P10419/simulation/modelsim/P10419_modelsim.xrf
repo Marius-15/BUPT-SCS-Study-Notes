@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10419/P10419.v
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10419/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P10419/db/P10419.cbx.xml
+design_name = P10419
+instance = comp, \state[0]~output , state[0]~output, P10419, 1
+instance = comp, \state[1]~output , state[1]~output, P10419, 1
+instance = comp, \clk~input , clk~input, P10419, 1
+instance = comp, \clk~inputclkctrl , clk~inputclkctrl, P10419, 1
+instance = comp, \k~input , k~input, P10419, 1
+instance = comp, \Mux0~0 , Mux0~0, P10419, 1
+instance = comp, \rst_n~input , rst_n~input, P10419, 1
+instance = comp, \rst_n~inputclkctrl , rst_n~inputclkctrl, P10419, 1
+instance = comp, \state[1]~reg0 , state[1]~reg0, P10419, 1
+instance = comp, \Mux1~0 , Mux1~0, P10419, 1
+instance = comp, \state[0]~reg0 , state[0]~reg0, P10419, 1

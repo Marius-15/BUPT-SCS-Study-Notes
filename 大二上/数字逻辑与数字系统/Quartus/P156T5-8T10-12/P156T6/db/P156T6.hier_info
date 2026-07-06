@@ -1,0 +1,8 @@
+|P156T6
+A => X.IN0
+B => X.IN1
+C => X.IN1
+D => X.IN1
+X <= X.DB_MAX_OUTPUT_PORT_TYPE
+
+

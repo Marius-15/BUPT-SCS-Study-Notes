@@ -1,0 +1,134 @@
+$comment
+	File created using the following command:
+		vcd file P156T11.msim.vcd -direction
+$end
+$date
+	Sun Dec 21 18:38:09 2025
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module P156T11_vlg_vec_tst $end
+$var reg 1 ! A $end
+$var reg 1 " B $end
+$var reg 1 # C $end
+$var reg 1 $ D $end
+$var reg 1 % E $end
+$var reg 1 & F $end
+$var wire 1 ' X $end
+$var wire 1 ( sampler $end
+$scope module i1 $end
+$var wire 1 ) gnd $end
+$var wire 1 * vcc $end
+$var wire 1 + unknown $end
+$var tri1 1 , devclrn $end
+$var tri1 1 - devpor $end
+$var tri1 1 . devoe $end
+$var wire 1 / C~input_o $end
+$var wire 1 0 X~output_o $end
+$var wire 1 1 A~input_o $end
+$var wire 1 2 B~input_o $end
+$var wire 1 3 D~input_o $end
+$var wire 1 4 F~input_o $end
+$var wire 1 5 E~input_o $end
+$var wire 1 6 or1~0_combout $end
+$var wire 1 7 or1~combout $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1!
+0"
+0#
+0$
+0%
+0&
+0'
+x(
+0)
+1*
+x+
+1,
+1-
+1.
+0/
+00
+11
+02
+03
+04
+05
+06
+07
+$end
+#10000
+1"
+12
+0(
+17
+10
+1'
+#30000
+0!
+01
+1(
+07
+00
+0'
+#40000
+0"
+02
+0(
+#60000
+1#
+1/
+1(
+#70000
+1$
+13
+0(
+16
+17
+10
+1'
+#90000
+0#
+0/
+1(
+06
+07
+00
+0'
+#110000
+0$
+03
+0(
+#130000
+1%
+15
+1(
+#150000
+1&
+14
+0(
+16
+17
+10
+1'
+#170000
+0%
+05
+1(
+06
+07
+00
+0'
+#200000
+0&
+04
+0(
+#1000000

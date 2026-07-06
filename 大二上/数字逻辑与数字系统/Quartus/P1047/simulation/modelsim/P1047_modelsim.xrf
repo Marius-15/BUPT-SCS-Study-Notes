@@ -1,0 +1,13 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1047/P1047.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1047/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1047/db/P1047.cbx.xml
+design_name = P1047
+instance = comp, \Q1~output , Q1~output, P1047, 1
+instance = comp, \Q2~output , Q2~output, P1047, 1
+instance = comp, \Q3~output , Q3~output, P1047, 1
+instance = comp, \CLK~input , CLK~input, P1047, 1
+instance = comp, \CLK~inputclkctrl , CLK~inputclkctrl, P1047, 1
+instance = comp, \JK2~feeder , JK2~feeder, P1047, 1
+instance = comp, \JK3~feeder , JK3~feeder, P1047, 1
+instance = comp, \JK1~0 , JK1~0, P1047, 1

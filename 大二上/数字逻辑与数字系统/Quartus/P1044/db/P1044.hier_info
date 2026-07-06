@@ -1,0 +1,9 @@
+|P1044
+Y2 <= D.DB_MAX_OUTPUT_PORT_TYPE
+CLK => D.CLK
+B => 3.IN0
+B => 1.IN0
+A => 1.IN1
+A => 2.IN1
+
+

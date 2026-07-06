@@ -1,0 +1,7 @@
+Analysis & Synthesis Status : Successful - Wed Dec 03 09:03:14 2025
+Quartus II 64-Bit Version : 9.1 Build 222 10/21/2009 SJ Full Version
+Revision Name : bcd_counter_7segment
+Top-level Entity Name : bcd_counter_7segment
+Family : MAX7000S
+Total macrocells : 11
+Total pins : 9

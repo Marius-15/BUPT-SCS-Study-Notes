@@ -1,0 +1,15 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1045/P1045.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1045/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1045/Waveform1.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1045/db/P1045.cbx.xml
+design_name = P1045
+instance = comp, \Q1~output , Q1~output, P1045, 1
+instance = comp, \Q2~output , Q2~output, P1045, 1
+instance = comp, \Q3~output , Q3~output, P1045, 1
+instance = comp, \Q4~output , Q4~output, P1045, 1
+instance = comp, \CLK~input , CLK~input, P1045, 1
+instance = comp, \CLK~inputclkctrl , CLK~inputclkctrl, P1045, 1
+instance = comp, \D2~0 , D2~0, P1045, 1
+instance = comp, \input1~input , input1~input, P1045, 1
+instance = comp, \JK2~0 , JK2~0, P1045, 1

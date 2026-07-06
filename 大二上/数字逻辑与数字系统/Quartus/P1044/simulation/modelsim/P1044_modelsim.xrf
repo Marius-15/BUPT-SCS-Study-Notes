@@ -1,0 +1,12 @@
+vendor_name = ModelSim
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1044/P1044.bdf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1044/Waveform.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1044/Waveform1.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1044/Waveform2.vwf
+source_file = 1, D:/personal/Desktop/BUPT/Digital_logic/Quartus/P1044/db/P1044.cbx.xml
+design_name = P1044
+instance = comp, \Y2~output , Y2~output, P1044, 1
+instance = comp, \CLK~input , CLK~input, P1044, 1
+instance = comp, \A~input , A~input, P1044, 1
+instance = comp, \B~input , B~input, P1044, 1
+instance = comp, \4~0 , 4~0, P1044, 1

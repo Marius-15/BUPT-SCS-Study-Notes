@@ -1,0 +1,9 @@
+Fitter Status : Successful - Wed Dec 03 09:03:15 2025
+Quartus II 64-Bit Version : 9.1 Build 222 10/21/2009 SJ Full Version
+Revision Name : bcd_counter_7segment
+Top-level Entity Name : bcd_counter_7segment
+Family : MAX7000S
+Device : EPM7128SLC84-15
+Timing Models : Final
+Total macrocells : 11 / 128 ( 9 % )
+Total pins : 13 / 68 ( 19 % )
