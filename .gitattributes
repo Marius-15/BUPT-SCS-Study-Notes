@@ -1,6 +1,6 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
-"/大二上/数据科学导论/期末大作业/train.csv" filter=lfs diff=lfs merge=lfs -text
-"/大二上/概率论与数理统计/《概率论与数理统计》电子讲义.pdf" filter=lfs diff=lfs merge=lfs -text
-"/大二上/离散数学下/偶数题答案.pdf" filter=lfs diff=lfs merge=lfs -text
-"/大二上/离散数学下/离散数学及其应用（原书第8版）.pdf" filter=lfs diff=lfs merge=lfs -text
-"/大二上/离散数学下/离散数学结构 第6版 (（美）BERNARD KOLMAN，ROBERT C.BUSBY著；罗平译 etc.) (Z-Library).pdf" filter=lfs diff=lfs merge=lfs -text
+"/数据科学导论/期末大作业/train.csv" filter=lfs diff=lfs merge=lfs -text
+"/概率论与数理统计/《概率论与数理统计》电子讲义.pdf" filter=lfs diff=lfs merge=lfs -text
+"/离散数学下/偶数题答案.pdf" filter=lfs diff=lfs merge=lfs -text
+"/离散数学下/离散数学及其应用（原书第8版）.pdf" filter=lfs diff=lfs merge=lfs -text
+"/离散数学下/离散数学结构 第6版 (（美）BERNARD KOLMAN，ROBERT C.BUSBY著；罗平译 etc.) (Z-Library).pdf" filter=lfs diff=lfs merge=lfs -text
