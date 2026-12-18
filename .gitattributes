@@ -1,0 +1,2 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+"/大一上/计算导论与程序设计/C Primer Plus(第6版)(中文版).pdf" filter=lfs diff=lfs merge=lfs -text
