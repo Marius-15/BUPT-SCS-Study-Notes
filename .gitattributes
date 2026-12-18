@@ -1,0 +1,17 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_small/fold_0/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_small/fold_1/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_small/fold_2/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_small/fold_3/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_small/fold_4/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_tiny/fold_0/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_tiny/fold_1/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_tiny/fold_2/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_tiny/fold_3/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/artifacts/models/final_torch_clean/tv_convnext_tiny/fold_4/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/remote_trained/artifacts/models/final_torch/tv_convnext_tiny/fold_0/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/remote_trained/artifacts/models/final_torch/tv_convnext_tiny/fold_1/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/remote_trained/artifacts/models/final_torch/tv_convnext_tiny/fold_2/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/remote_trained/artifacts/models/final_torch/tv_convnext_tiny/fold_3/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/基于大数据的机器学习/期末大作业/项目源码/remote_trained/artifacts/models/final_torch/tv_convnext_tiny/fold_4/best.pt" filter=lfs diff=lfs merge=lfs -text
+"/大二下/面向对象程序设计实践（JAVA）/JAVA语言程序设计第二版--郑莉.pdf" filter=lfs diff=lfs merge=lfs -text

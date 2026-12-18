@@ -1,0 +1,35 @@
+000.000 =============================================================
+000.000                     Station A                               
+000.000 -------------------------------------------------------------
+000.000 Protocol.lib, version 4.0, jiangyanjun0718@bupt.edu.cn
+000.000 Channel: 8000 bps, 270 ms propagation delay, bit error rate 0
+000.000 Log file "D:\personal\Desktop\BUPT\Computer Network\Lab1-2024(Win+Linux)\Lab1-Windows-VS2022\datalink-A.log", TCP port 59144, debug mask 0x00
+000.000 Station A is waiting for station B on TCP port 59144 ... Done.
+000.092 New epoch: Sun May 31 15:10:04 2026
+000.092 =================================================================
+000.092 
+000.092 Designed by Zheng Hongnv, build: May 31 2026  15:09:29
+003.418 .... 8 packets received, 7851 bps, 98.13%, Err 0 (0.0e+00)
+005.571 .... 16 packets received, 7728 bps, 96.60%, Err 0 (0.0e+00)
+007.656 .... 24 packets received, 7771 bps, 97.14%, Err 0 (0.0e+00)
+009.741 .... 32 packets received, 7793 bps, 97.41%, Err 0 (0.0e+00)
+011.904 .... 40 packets received, 7748 bps, 96.85%, Err 0 (0.0e+00)
+014.002 .... 48 packets received, 7758 bps, 96.98%, Err 0 (0.0e+00)
+016.120 .... 56 packets received, 7755 bps, 96.94%, Err 0 (0.0e+00)
+018.225 .... 64 packets received, 7758 bps, 96.98%, Err 0 (0.0e+00)
+020.317 .... 72 packets received, 7767 bps, 97.08%, Err 0 (0.0e+00)
+022.448 .... 80 packets received, 7759 bps, 96.98%, Err 0 (0.0e+00)
+024.555 .... 88 packets received, 7760 bps, 97.00%, Err 0 (0.0e+00)
+026.664 .... 96 packets received, 7761 bps, 97.01%, Err 0 (0.0e+00)
+028.781 .... 104 packets received, 7759 bps, 96.99%, Err 0 (0.0e+00)
+030.911 .... 112 packets received, 7754 bps, 96.93%, Err 0 (0.0e+00)
+033.005 .... 120 packets received, 7759 bps, 96.99%, Err 0 (0.0e+00)
+035.144 .... 128 packets received, 7753 bps, 96.91%, Err 0 (0.0e+00)
+037.246 .... 136 packets received, 7755 bps, 96.94%, Err 0 (0.0e+00)
+039.357 .... 144 packets received, 7756 bps, 96.94%, Err 0 (0.0e+00)
+041.470 .... 152 packets received, 7755 bps, 96.94%, Err 0 (0.0e+00)
+043.585 .... 160 packets received, 7755 bps, 96.94%, Err 0 (0.0e+00)
+045.673 .... 168 packets received, 7759 bps, 96.99%, Err 0 (0.0e+00)
+047.820 .... 176 packets received, 7753 bps, 96.92%, Err 0 (0.0e+00)
+049.889 .... 184 packets received, 7760 bps, 97.01%, Err 0 (0.0e+00)
+050.432 TCP Disconnected.

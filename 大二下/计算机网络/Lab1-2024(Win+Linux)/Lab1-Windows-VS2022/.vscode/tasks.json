@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "type": "cppbuild",
+      "label": "C: gcc.exe build datalink",
+      "command": "E:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "args": [
+        "-fdiagnostics-color=always",
+        "-g",
+        "datalink.c",
+        "protocol.c",
+        "crc32.c",
+        "lprintf.c",
+        "getopt.c",
+        "-o",
+        "${fileDirname}\\datalink.exe",
+        "-lwsock32"
+      ],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "build datalink with gcc"
+    }
+  ],
+  "version": "2.0.0"
+}

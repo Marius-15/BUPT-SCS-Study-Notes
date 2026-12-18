@@ -1,0 +1,108 @@
+{
+  "models_dir": "artifacts\\models\\final_torch_clean",
+  "model_names": [
+    "tv_efficientnet_v2_s",
+    "tv_convnext_tiny",
+    "tv_convnext_small"
+  ],
+  "step": 0.05,
+  "num_rows": 16974,
+  "class_names": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "best": {
+    "accuracy": 0.9581124072110286,
+    "weights": {
+      "tv_efficientnet_v2_s": 0.15000000000000002,
+      "tv_convnext_tiny": 0.55,
+      "tv_convnext_small": 0.30000000000000004
+    }
+  },
+  "top10": [
+    {
+      "accuracy": 0.9581124072110286,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.15000000000000002,
+        "tv_convnext_tiny": 0.55,
+        "tv_convnext_small": 0.30000000000000004
+      }
+    },
+    {
+      "accuracy": 0.9579945799457995,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.1,
+        "tv_convnext_tiny": 0.55,
+        "tv_convnext_small": 0.35000000000000003
+      }
+    },
+    {
+      "accuracy": 0.9579356663131848,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.2,
+        "tv_convnext_tiny": 0.55,
+        "tv_convnext_small": 0.25
+      }
+    },
+    {
+      "accuracy": 0.9578178390479557,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.1,
+        "tv_convnext_tiny": 0.6000000000000001,
+        "tv_convnext_small": 0.30000000000000004
+      }
+    },
+    {
+      "accuracy": 0.9578178390479557,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.15000000000000002,
+        "tv_convnext_tiny": 0.6000000000000001,
+        "tv_convnext_small": 0.25
+      }
+    },
+    {
+      "accuracy": 0.9578178390479557,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.25,
+        "tv_convnext_tiny": 0.45,
+        "tv_convnext_small": 0.30000000000000004
+      }
+    },
+    {
+      "accuracy": 0.9577589254153411,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.15000000000000002,
+        "tv_convnext_tiny": 0.5,
+        "tv_convnext_small": 0.35000000000000003
+      }
+    },
+    {
+      "accuracy": 0.9577589254153411,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.15000000000000002,
+        "tv_convnext_tiny": 0.65,
+        "tv_convnext_small": 0.2
+      }
+    },
+    {
+      "accuracy": 0.9577589254153411,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.25,
+        "tv_convnext_tiny": 0.55,
+        "tv_convnext_small": 0.2
+      }
+    },
+    {
+      "accuracy": 0.9577000117827266,
+      "weights": {
+        "tv_efficientnet_v2_s": 0.25,
+        "tv_convnext_tiny": 0.5,
+        "tv_convnext_small": 0.25
+      }
+    }
+  ]
+}
