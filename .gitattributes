@@ -1,4 +1,4 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
-"/大一下/大学物理D/物理学 下册.pdf" filter=lfs diff=lfs merge=lfs -text
-"/大一下/大学物理D/物理学（第七版）习题分析与解答.pdf" filter=lfs diff=lfs merge=lfs -text
-"/大一下/电路与电子学基础/简明电路与电子学基础.pdf" filter=lfs diff=lfs merge=lfs -text
+"/大学物理D/物理学 下册.pdf" filter=lfs diff=lfs merge=lfs -text
+"/大学物理D/物理学（第七版）习题分析与解答.pdf" filter=lfs diff=lfs merge=lfs -text
+"/电路与电子学基础/简明电路与电子学基础.pdf" filter=lfs diff=lfs merge=lfs -text
