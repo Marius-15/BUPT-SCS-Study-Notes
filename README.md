@@ -2,7 +2,7 @@
 
 本人学习时一直没有找到大数据前辈的学习指南，于是斗胆自己写了一个供学弟学妹们参考，有疑问随时可以给我发邮件~（邮箱：[marius@bupt.edu.cn](mailto:marius@bupt.edu.cn) / [286880932@qq.com](mailto:286880932@qq.com)，直接加QQ也可以哈）
 
-切换对应学期的分支就可以看到对应的资料和心得了，隔得时间太久，大一的心得就没写了，大二上及以后的都写了心得~
+大部分课程是计科、大数据、网工通用的，切换对应学期的分支就可以看到对应的资料和心得了，隔得时间太久，大一的心得就没写了，大二上及以后的都写了心得~
 
 [大一上](https://github.com/Marius-15/BUPT-SCS-Study-Notes/tree/%E5%A4%A7%E4%B8%80%E4%B8%8A) · [大一下](https://github.com/Marius-15/BUPT-SCS-Study-Notes/tree/%E5%A4%A7%E4%B8%80%E4%B8%8B) · [大二上](https://github.com/Marius-15/BUPT-SCS-Study-Notes/tree/%E5%A4%A7%E4%BA%8C%E4%B8%8A) · [大二下](https://github.com/Marius-15/BUPT-SCS-Study-Notes/tree/%E5%A4%A7%E4%BA%8C%E4%B8%8B)
 
