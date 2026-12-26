@@ -12,7 +12,7 @@
 - [Melo24-8 / BUPTCS-Study-Materials](https://github.com/Melo24-8/BUPTCS-Study-Materials)
 - [ST2005-gif / Course-Learning-Tips-from-bupt-scs](https://github.com/ST2005-gif/Course-Learning-Tips-from-bupt-scs)
 
-资料来源：
+部分资料来源：
 
 - [BYR Docs](https://byrdocs.org/)
 - [William-Seven / Collected-study-materials-from-BUPT](https://github.com/William-Seven/Collected-study-materials-from-BUPT/tree/main)
